@@ -20,7 +20,7 @@ What makes HVAC different from other trades is **seasonality**: demand for cooli
 | Replacement | "new AC unit cost", "heat pump installation [town]" | Detailed service pages, financing info |
 | Research | "heat pump vs furnace", "how often to service AC", "why is my AC blowing warm air" | Helpful guides |
 
-Terms vary by country: "furnace" and "AC" in the US and Canada, "boiler" and "air conditioning" in the UK, "split system" and "ducted" in Australia. Use the words your customers use.
+Terms vary by country: "furnace" and "AC" in the US and Canada, "boiler" and "air conditioning" in the UK, "split system" and "ducted" in Australia. Use the words your customers use. For a longer list grouped by intent, and free ways to find your own, see our guide to [HVAC keywords](/blog/hvac-keywords/).
 
 ## Step 1: Make your Google Business Profile work hard
 
