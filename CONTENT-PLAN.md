@@ -11,7 +11,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 3. Update: google-ai-overviews-small-business (expand AI Mode, 2026 changes)
 - [x] 4. New: ChatGPT vs Gemini vs Claude for small business
 - [x] 5. New: HVAC keywords: what customers type into Google (target "hvac keywords")
-- [ ] 6. Update: hvac-seo (add winter, heating and air conditioning sections; "seo for hvac", "air conditioning seo")
+- [x] 6. Update: hvac-seo (add winter, heating and air conditioning sections; "seo for hvac", "air conditioning seo")
 - [ ] 7. New: AI bots on your website: block them or let them in? (GPTBot, robots.txt, AI agents)
 - [ ] 8. New: SEO for lawyers and law firms
 - [ ] 9. New: Google Business Profile posts: what to post, with examples
@@ -44,3 +44,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-11-26: Google AI Overviews and AI Mode: What They Mean for Small Businesses in 2026 (update): https://rankfolk.com/blog/google-ai-overviews-small-business/
 - 2026-11-27: ChatGPT vs Gemini vs Claude for Small Business: Which Should You Use?: https://rankfolk.com/blog/chatgpt-vs-gemini-vs-claude/
 - 2026-11-28: HVAC Keywords: What Customers Type Into Google: https://rankfolk.com/blog/hvac-keywords/
+- 2026-11-29: HVAC SEO: How Heating and Air Conditioning Companies Get More Calls (update): https://rankfolk.com/blog/hvac-seo/

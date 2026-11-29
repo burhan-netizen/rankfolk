@@ -57,7 +57,7 @@ Your past customers already trust you. To get more referrals:
 - **Ask directly** at the end of a job: "If any of your neighbors need similar work, we'd really appreciate the recommendation."
 - **Leave something behind:** a few business cards or a fridge magnet.
 - **Put up a yard sign** during the job, with permission. Neighbors notice work happening on their street.
-- **Stay in touch:** a seasonal reminder or maintenance tip keeps you top of mind.
+- **Stay in touch:** a seasonal reminder or maintenance tip keeps you top of mind. Heating and cooling companies can plan these around the year, as our [HVAC SEO guide](/blog/hvac-seo/) explains.
 
 ## 5. Partner with people who see your customers first
 
