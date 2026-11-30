@@ -125,7 +125,7 @@ Yes. Since August 31, 2026, every site in Search Console has a **Search generati
 - **Include** (the default): your pages can appear as links in AI Overviews, AI Mode and AI features in Discover, and can be used to help ground AI answers.
 - **Exclude**: your pages won't be linked in those features or used to build their answers, and you won't get traffic or impressions from them. Google says the change usually takes effect within a few days.
 
-According to Google, excluding your site doesn't affect your rankings in other parts of Search. But content from other sites will still appear in those AI answers, and Google notes it may look similar to yours. Older options still exist too: `nosnippet` and similar controls limit how your pages show in all of Search, not just AI features, and the `Google-Extended` setting is about AI training, not about appearing in AI answers.
+According to Google, excluding your site doesn't affect your rankings in other parts of Search. But content from other sites will still appear in those AI answers, and Google notes it may look similar to yours. Older options still exist too: `nosnippet` and similar controls limit how your pages show in all of Search, not just AI features, and the `Google-Extended` setting is about AI training, not about appearing in AI answers. Our guide to [AI bots on your website](/blog/block-ai-bots/) explains Google-Extended alongside the ChatGPT, Claude and Perplexity bots.
 
 For most local businesses, **excluding is a bad trade.** A competitor gets linked instead of you, and you lose a way to be found by people researching a job before they hire. It can make sense for publishers whose income depends on page views, but a plumber, roofer or accountant usually wants every chance to be seen.
 

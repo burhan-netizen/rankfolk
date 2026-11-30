@@ -73,7 +73,7 @@ You can't control every mention, but you can earn them by doing good work, being
 
 Some website security settings and plugins block bots aggressively. That can include the crawlers AI tools use. Check your `robots.txt` file (visit `yourdomain.com/robots.txt`) and any firewall or bot-protection settings with your web developer or hosting provider.
 
-If you want to appear in ChatGPT search, make sure OAI-SearchBot isn't blocked. If you want to appear in Google's AI features, make sure Googlebot can crawl your site, which is required for normal Google Search too.
+If you want to appear in ChatGPT search, make sure OAI-SearchBot isn't blocked. If you want to appear in Google's AI features, make sure Googlebot can crawl your site, which is required for normal Google Search too. Our guide to [AI bots on your website](/blog/block-ai-bots/) explains which bots to allow, which you can safely block, and a ready-to-use robots.txt.
 
 ## Step 7: Measure AI traffic
 
