@@ -31,7 +31,7 @@ Unverified profiles are less likely to appear. If yours isn't verified, start th
 
 This is one of the most important settings on your profile. Google's [guidelines](https://support.google.com/business/answer/3038177) say to pick the fewest categories that describe your core business, as specifically as possible. The category should finish the sentence "This business **is** a...".
 
-- "Personal injury attorney" beats "Lawyer"
+- "Personal injury attorney" beats "Lawyer" (more for law firms in our [SEO for lawyers guide](/blog/seo-for-lawyers/))
 - "Thai restaurant" beats "Restaurant"
 - "Concrete contractor" beats "Contractor"
 

@@ -24,7 +24,7 @@ In the same Ahrefs poll, the most common hourly rate was $75 to $100 and the mos
 
 ## What affects the price
 
-- **Competition.** Ranking a personal injury lawyer in a major city costs far more effort than ranking a dog groomer in a small town.
+- **Competition.** Ranking a personal injury lawyer in a major city costs far more effort than ranking a dog groomer in a small town (see our guide to [SEO for lawyers](/blog/seo-for-lawyers/)).
 - **How many locations or services** you want to rank for.
 - **Your starting point.** A broken or slow website needs fixing first.
 - **Content.** Writing service pages and articles takes time, and good writing costs more.

@@ -13,7 +13,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 5. New: HVAC keywords: what customers type into Google (target "hvac keywords")
 - [x] 6. Update: hvac-seo (add winter, heating and air conditioning sections; "seo for hvac", "air conditioning seo")
 - [x] 7. New: AI bots on your website: block them or let them in? (GPTBot, robots.txt, AI agents)
-- [ ] 8. New: SEO for lawyers and law firms
+- [x] 8. New: SEO for lawyers and law firms
 - [ ] 9. New: Google Business Profile posts: what to post, with examples
 - [ ] 10. Update: how-to-set-up-google-business-profile (cover "create google business profile" wording)
 - [ ] 11. New: SEO for real estate agents
@@ -46,3 +46,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-11-28: HVAC Keywords: What Customers Type Into Google: https://rankfolk.com/blog/hvac-keywords/
 - 2026-11-29: HVAC SEO: How Heating and Air Conditioning Companies Get More Calls (update): https://rankfolk.com/blog/hvac-seo/
 - 2026-11-30: AI Bots on Your Website: Block Them or Let Them In?: https://rankfolk.com/blog/block-ai-bots/
+- 2026-12-01: SEO for Lawyers: How Law Firms Get More Clients From Google: https://rankfolk.com/blog/seo-for-lawyers/
