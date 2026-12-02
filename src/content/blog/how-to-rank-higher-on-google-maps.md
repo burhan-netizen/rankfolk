@@ -73,7 +73,7 @@ A few new photos every month keeps your profile looking active and helps custome
 
 ## 8. Publish posts
 
-Posts let you share updates, offers and events on your profile. Posts older than six months are archived unless you set a date range ([Google's post guidelines](https://support.google.com/business/answer/7662907)). A short post every week or two, ideally with a photo of recent work, is a simple habit.
+Posts let you share updates, offers and events on your profile. Posts older than six months are archived unless you set a date range ([Google's post guidelines](https://support.google.com/business/answer/7662907)). A short post every week or two, ideally with a photo of recent work, is a simple habit. For ideas and examples, see [what to post on your Google Business Profile](/blog/google-business-profile-posts/).
 
 ## 9. Strengthen your website
 

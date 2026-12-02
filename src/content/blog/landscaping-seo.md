@@ -74,7 +74,7 @@ Maintenance customers are a great source of reviews because you see them often. 
 
 ## Step 6: Plan for the seasons
 
-Publish seasonal pages and Business Profile posts **before** each season starts: spring cleanups, summer irrigation, fall cleanups, and winter services if you offer them. Refresh the same pages each year instead of creating new ones.
+Publish seasonal pages and Business Profile posts **before** each season starts: spring cleanups, summer irrigation, fall cleanups, and winter services if you offer them. Refresh the same pages each year instead of creating new ones. Our [Google Business Profile posts guide](/blog/google-business-profile-posts/) has seasonal post examples you can adapt.
 
 ## Step 7: Get mentioned beyond your site
 
