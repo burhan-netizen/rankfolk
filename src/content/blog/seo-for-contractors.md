@@ -38,7 +38,7 @@ Key settings for contractors:
 - **Services:** add every service you offer, with a short description.
 - **Photos:** before and after shots, your crew, your branded vehicles and equipment.
 
-We have a full guide on [setting up a Google Business Profile without a storefront](/blog/google-business-profile-without-address/) if you work from home.
+For every step from creating or claiming your profile to verification, follow our [guide to creating a Google Business Profile](/blog/how-to-set-up-google-business-profile/). We also have a full guide on [setting up a Google Business Profile without a storefront](/blog/google-business-profile-without-address/) if you work from home.
 
 ## Step 2: Build a website that matches how people search
 

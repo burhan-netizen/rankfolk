@@ -16,7 +16,7 @@ Below are 15 ideas, grouped by how quickly they tend to pay off. Don't try to do
 
 ### 1. Complete your Google Business Profile
 
-When people search for your type of business nearby, Google shows a map with a few businesses. Being there, with a complete profile, photos and reviews, is one of the cheapest ways to get new customers. Start with our Google Business Profile setup guide.
+When people search for your type of business nearby, Google shows a map with a few businesses. Being there, with a complete profile, photos and reviews, is one of the cheapest ways to get new customers. Start with our [Google Business Profile setup guide](/blog/how-to-set-up-google-business-profile/).
 
 ### 2. Ask every customer for a Google review
 

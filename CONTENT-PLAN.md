@@ -15,7 +15,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 7. New: AI bots on your website: block them or let them in? (GPTBot, robots.txt, AI agents)
 - [x] 8. New: SEO for lawyers and law firms
 - [x] 9. New: Google Business Profile posts: what to post, with examples
-- [ ] 10. Update: how-to-set-up-google-business-profile (cover "create google business profile" wording)
+- [x] 10. Update: how-to-set-up-google-business-profile (cover "create google business profile" wording)
 - [ ] 11. New: SEO for real estate agents
 - [ ] 12. New: How to choose Google Business Profile categories
 - [ ] 13. Update: is-ai-content-bad-for-seo (add "Can Google detect AI content?")
@@ -48,3 +48,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-11-30: AI Bots on Your Website: Block Them or Let Them In?: https://rankfolk.com/blog/block-ai-bots/
 - 2026-12-01: SEO for Lawyers: How Law Firms Get More Clients From Google: https://rankfolk.com/blog/seo-for-lawyers/
 - 2026-12-02: Google Business Profile Posts: What to Post, With Examples: https://rankfolk.com/blog/google-business-profile-posts/
+- 2026-12-03: How to Create a Google Business Profile (Google My Business): Step by Step (update): https://rankfolk.com/blog/how-to-set-up-google-business-profile/
