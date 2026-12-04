@@ -39,7 +39,7 @@ Look at the businesses already ranking at the top for your main search. Their pr
 
 ## 3. Use your real business name, nothing else
 
-Adding keywords or locations to your name ("Smith Plumbing Best Plumber Leeds") might look like it helps, but it breaks Google's guidelines and is a common reason profiles get suspended. Use the name on your signage and paperwork.
+Adding keywords or locations to your name ("Smith Plumbing Best Plumber Leeds") might look like it helps, but it breaks Google's guidelines and is a common reason profiles get suspended. Use the name on your signage and paperwork. Lawyers, real estate agents and other individual practitioners have their own naming rules, covered in our guide to [SEO for real estate agents](/blog/seo-for-real-estate-agents/).
 
 ## 4. Fill in every relevant field
 

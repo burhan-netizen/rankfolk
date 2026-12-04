@@ -37,7 +37,7 @@ For "lawyer near me" style searches, the map results usually appear above the no
 
 ### Profiles for individual lawyers
 
-Lawyers are one of the professions Google names as "individual practitioners". According to [Google's guidelines](https://support.google.com/business/answer/3038177), a public-facing lawyer can have their own Business Profile if they can be contacted directly at the verified location during stated hours. Support staff shouldn't get their own profiles, and a lawyer shouldn't have several profiles for different specialties. If there are several lawyers at one office, the firm gets its own profile and each lawyer's profile uses only the lawyer's name. For a solo lawyer, one profile for the firm is usually simplest.
+Lawyers are one of the professions Google names as "individual practitioners". According to [Google's guidelines](https://support.google.com/business/answer/3038177), a public-facing lawyer can have their own Business Profile if they can be contacted directly at the verified location during stated hours. Support staff shouldn't get their own profiles, and a lawyer shouldn't have several profiles for different specialties. If there are several lawyers at one office, the firm gets its own profile and each lawyer's profile uses only the lawyer's name. For a solo lawyer, one profile for the firm is usually simplest. Real estate agents follow the same rules, explained in our [SEO for real estate agents](/blog/seo-for-real-estate-agents/) guide.
 
 Our [Google Business Profile setup guide](/blog/how-to-set-up-google-business-profile/) walks through every section, and the [verification video checklist](/tools/verification-video-checklist/) helps you pass verification first time.
 
