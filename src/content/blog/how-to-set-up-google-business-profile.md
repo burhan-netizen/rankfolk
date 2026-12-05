@@ -111,7 +111,7 @@ A complete profile ranks better and gets more calls. Once you're verified, fill 
 - **Hours:** including holiday hours, so customers don't arrive to a closed door
 - **Business description:** up to 750 characters. Say what you do, where, and what makes you different. Write for humans, not search engines.
 - **Services or products:** list each service you offer, with a short description and price if you're comfortable sharing it
-- **Additional categories:** add a few secondary categories that match other services you offer
+- **Additional categories:** add a few secondary categories that match other services you offer (our guide to [choosing Google Business Profile categories](/blog/google-business-profile-categories/) has examples)
 - **Attributes:** things like "Wheelchair accessible" or "Online appointments"
 - **Photos:** your logo, a cover photo, and real photos of your work, team and location. Real photos beat stock images every time.
 

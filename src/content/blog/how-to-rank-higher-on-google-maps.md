@@ -35,7 +35,7 @@ This is one of the most important settings on your profile. Google's [guidelines
 - "Thai restaurant" beats "Restaurant"
 - "Concrete contractor" beats "Contractor"
 
-Look at the businesses already ranking at the top for your main search. Their primary category is a strong clue.
+Look at the businesses already ranking at the top for your main search. Their primary category is a strong clue. For step-by-step help and examples by trade, see [how to choose Google Business Profile categories](/blog/google-business-profile-categories/).
 
 ## 3. Use your real business name, nothing else
 
