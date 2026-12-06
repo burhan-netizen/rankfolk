@@ -115,7 +115,7 @@ ChatGPT, Claude, Gemini and Copilot can all do this well. The method above matte
 
 ### Will Google penalize AI-written website copy?
 
-Google rewards helpful content however it's produced. Edited, accurate, specific copy is fine. Mass-produced, low-value pages are the risk.
+Google rewards helpful content however it's produced. Edited, accurate, specific copy is fine. Mass-produced, low-value pages are the risk. Wondering whether Google can tell AI wrote it? Our guide [can Google detect AI content?](/blog/is-ai-content-bad-for-seo/) covers what Google checks for.
 
 ### Should I hire a copywriter instead?
 
