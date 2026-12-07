@@ -28,7 +28,7 @@ Two details matter for small business owners:
 - **An impression doesn't mean someone looked at you.** Google generally counts an impression when your link is on the page of results someone is viewing, even if they never scroll down to it. So a result at the bottom of page one can collect impressions all day without being seen.
 - **Clicks only count when someone lands on your website.** If people call you straight from your Google Business Profile, or get directions in Maps, that won't show up as a click in Search Console. More on that below.
 
-If you haven't set Search Console up yet, start with our [Google Search Console setup guide](/blog/how-to-set-up-google-search-console/).
+If you haven't set Search Console up yet, start with our [Google Search Console setup guide](/blog/how-to-set-up-google-search-console/). For a walkthrough of every part of the report, see [the Search Console Performance report explained](/blog/search-console-performance-report/).
 
 ## Is "impressions but no clicks" normal?
 

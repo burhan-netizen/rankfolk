@@ -19,7 +19,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 11. New: SEO for real estate agents
 - [x] 12. New: How to choose Google Business Profile categories
 - [x] 13. Update: is-ai-content-bad-for-seo (add "Can Google detect AI content?")
-- [ ] 14. New: Google Search Console Performance report explained
+- [x] 14. New: Google Search Console Performance report explained
 - [ ] 15. New: How to get and share your Google review link (link the review request generator)
 - [ ] 16. New: Service area pages: how to write town pages without spam
 - [ ] 17. Update: what-is-google-local (local search results, listings, "google local" variants)
@@ -52,3 +52,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-04: SEO for Real Estate Agents: How to Get More Clients From Google: https://rankfolk.com/blog/seo-for-real-estate-agents/
 - 2026-12-05: How to Choose Google Business Profile Categories, With Examples for Contractors: https://rankfolk.com/blog/google-business-profile-categories/
 - 2026-12-06: Is AI Content Bad for SEO? And Can Google Detect It? (update): https://rankfolk.com/blog/is-ai-content-bad-for-seo/
+- 2026-12-07: Google Search Console Performance Report Explained for Small Business Owners: https://rankfolk.com/blog/search-console-performance-report/
