@@ -26,7 +26,7 @@ Google lets you create a direct review link and a QR code from your Business Pro
 2. Select **Read reviews**, then **Get more reviews**.
 3. Copy the link, or save the QR code image.
 
-Note: Google says QR codes can't be generated on mobile, so use a computer for that step. Save the link somewhere you can grab it quickly, such as a note on your phone or a text shortcut.
+Note: Google says QR codes can't be generated on mobile, so use a computer for that step. Save the link somewhere you can grab it quickly, such as a note on your phone or a text shortcut. For phone steps, testing and every place to share it, see our guide on [how to get and share your Google review link](/blog/google-review-link/).
 
 ## Step 2: Ask at the happiest moment
 
