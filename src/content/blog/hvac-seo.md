@@ -171,7 +171,7 @@ Business Profile fixes and new reviews can help within weeks. New service pages 
 
 ### How do I rank in more towns?
 
-Start with your Business Profile service areas and mention the towns naturally on your service and contact pages. Only create separate town pages if each has genuinely useful local content; copied pages with the town swapped don't help. Our [SEO for contractors guide](/blog/seo-for-contractors/) covers this in more depth.
+Start with your Business Profile service areas and mention the towns naturally on your service and contact pages. Only create separate town pages if each has genuinely useful local content; copied pages with the town swapped don't help. Our guide to [service area pages](/blog/service-area-pages/) shows how to write them, and our [SEO for contractors guide](/blog/seo-for-contractors/) covers the wider picture.
 
 ## HVAC SEO checklist
 

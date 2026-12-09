@@ -57,7 +57,7 @@ Your website should make it obvious **what you do and where you do it**. That me
 - A clear list of the areas you serve
 - Your address (if customers visit) and phone number on every page
 
-Should you create a page for every suburb? Only if you have something genuinely different to say about each one, such as local projects, photos and reviews from that area. Twenty near-identical pages with the town name swapped out is thin content, and it rarely helps.
+Should you create a page for every suburb? Only if you have something genuinely different to say about each one, such as local projects, photos and reviews from that area. Twenty near-identical pages with the town name swapped out is thin content, and it rarely helps. Our guide to [service area pages](/blog/service-area-pages/) shows how to write town pages that are worth having.
 
 ## Step 4: Get reviews every week, not once a year
 

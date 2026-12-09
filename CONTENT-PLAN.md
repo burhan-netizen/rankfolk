@@ -21,7 +21,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 13. Update: is-ai-content-bad-for-seo (add "Can Google detect AI content?")
 - [x] 14. New: Google Search Console Performance report explained
 - [x] 15. New: How to get and share your Google review link (link the review request generator)
-- [ ] 16. New: Service area pages: how to write town pages without spam
+- [x] 16. New: Service area pages: how to write town pages without spam
 - [ ] 17. Update: what-is-google-local (local search results, listings, "google local" variants)
 - [ ] 18. New: Local citations: which listings matter in the USA, UK, Canada and Australia
 - [ ] 19. New: LocalBusiness schema explained for small businesses
@@ -54,3 +54,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-06: Is AI Content Bad for SEO? And Can Google Detect It? (update): https://rankfolk.com/blog/is-ai-content-bad-for-seo/
 - 2026-12-07: Google Search Console Performance Report Explained for Small Business Owners: https://rankfolk.com/blog/search-console-performance-report/
 - 2026-12-08: How to Get and Share Your Google Review Link (and QR Code): https://rankfolk.com/blog/google-review-link/
+- 2026-12-09: Service Area Pages: How to Write Town Pages Without Spam: https://rankfolk.com/blog/service-area-pages/
