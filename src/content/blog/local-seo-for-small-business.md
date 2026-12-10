@@ -20,7 +20,7 @@ When someone searches with local intent, Google usually shows a map with a few b
 - **Distance:** how close you are to the searcher, or to the location in the search
 - **Prominence:** how well known you are, including reviews, ratings and links from other sites
 
-You can't move your business closer to everyone. But relevance and prominence are almost entirely in your hands.
+You can't move your business closer to everyone. But relevance and prominence are almost entirely in your hands. For a plain-English tour of the local pack, local finder and Maps results, read [what Google Local means](/blog/what-is-google-local/).
 
 ## Step 1: Get your Google Business Profile right
 
