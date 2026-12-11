@@ -32,7 +32,7 @@ AI tools are summarizing. If your information is confusing or contradictory, the
 - Phone number, website and hours
 - Key services and specialties
 
-Put them on your website (homepage, about page, contact page and footer), your Google Business Profile, Apple Maps, Bing Places and the main directories in your country.
+Put them on your website (homepage, about page, contact page and footer), your Google Business Profile, Apple Maps, Bing Places and the [main directories in your country](/blog/local-citations/).
 
 ## Step 2: Complete your Google Business Profile
 

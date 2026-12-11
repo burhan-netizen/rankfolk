@@ -46,7 +46,7 @@ Pick one exact version and use it on:
 - Apple Maps (Apple Business Connect) and Bing Places
 - Any directories you're listed on
 
-You don't need to be on hundreds of directories. Get the main ones right and fix any old listings with outdated details.
+You don't need to be on hundreds of directories. Get the main ones right and fix any old listings with outdated details. Our guide to [local citations](/blog/local-citations/) lists which directories matter in each country.
 
 ## Step 3: Build location-aware service pages
 
