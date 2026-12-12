@@ -97,6 +97,7 @@ Behind the scenes, your site should have:
 - An SSL certificate (https and the padlock)
 - A sitemap, submitted in Google Search Console
 - A link to your Google Business Profile
+- LocalBusiness schema, a hidden block of code that spells out your business details for search engines (see our guide to [LocalBusiness schema](/blog/localbusiness-schema/))
 
 ## Things to leave off
 

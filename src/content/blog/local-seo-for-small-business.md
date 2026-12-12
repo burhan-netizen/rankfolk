@@ -48,6 +48,8 @@ Pick one exact version and use it on:
 
 You don't need to be on hundreds of directories. Get the main ones right and fix any old listings with outdated details. Our guide to [local citations](/blog/local-citations/) lists which directories matter in each country.
 
+On your own website, you can also add [LocalBusiness schema](/blog/localbusiness-schema/), a small block of code that spells out the same details in a format search engines read directly.
+
 ## Step 3: Build location-aware service pages
 
 Your website should make it obvious **what you do and where you do it**. That means:
