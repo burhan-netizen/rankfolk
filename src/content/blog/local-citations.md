@@ -126,7 +126,7 @@ Want a quick view of how your Google presence stacks up overall? Our free [Googl
 
 ## Free tools vs paid citation services
 
-You can do the core listings yourself in a few hours. Paid services from companies such as BrightLocal, Whitespark, Yext or Moz Local can help when:
+You can do the core listings yourself in a few hours with [free local SEO tools](/blog/free-seo-tools-for-small-business/) like Bing Places and Apple Business Connect. Paid services from companies such as BrightLocal, Whitespark, Yext or Moz Local can help when:
 
 - You have several locations
 - You've moved or rebranded and need to clean up a messy history

@@ -25,7 +25,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 17. Update: what-is-google-local (local search results, listings, "google local" variants)
 - [x] 18. New: Local citations: which listings matter in the USA, UK, Canada and Australia
 - [x] 19. New: LocalBusiness schema explained for small businesses
-- [ ] 20. Update: free-seo-tools-for-small-business (free local SEO tools, Rankfolk tools)
+- [x] 20. Update: free-seo-tools-for-small-business (free local SEO tools, Rankfolk tools)
 - [ ] 21. New: How to write a homepage that gets calls
 - [ ] 22. New: How to get backlinks for a local business
 - [ ] 23. New: Google Guaranteed vs Google Screened explained
@@ -58,3 +58,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-10: What Is Google Local? Local Search Results and Listings Explained (update): https://rankfolk.com/blog/what-is-google-local/
 - 2026-12-11: Local Citations: Which Listings Matter in the USA, UK, Canada and Australia: https://rankfolk.com/blog/local-citations/
 - 2026-12-12: LocalBusiness Schema Explained for Small Businesses: https://rankfolk.com/blog/localbusiness-schema/
+- 2026-12-13: The Best Free SEO Tools for Small Businesses, Including Local SEO (update): https://rankfolk.com/blog/free-seo-tools-for-small-business/
