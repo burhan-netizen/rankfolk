@@ -19,6 +19,8 @@ Visitors decide in seconds whether they're in the right place. The first thing t
 - Weak: "Quality You Can Trust"
 - Strong: "Concrete Driveways, Patios and Slabs in Fort Worth"
 
+Our guide on [how to write a homepage that gets calls](/blog/homepage-that-gets-calls/) shows what to put under that headline, section by section.
+
 ## 2. A tappable phone number at the top of every page
 
 Most homeowners search for contractors on their phones. Your number should be visible without scrolling and dial straight away when tapped. A "Call now" button that stays on screen as people scroll is even better.

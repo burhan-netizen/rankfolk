@@ -35,6 +35,8 @@ Include:
 - A clear call to action: call, book, or request a quote
 - Your phone number, visible and tappable on mobile
 
+For a section-by-section layout with headline examples, see [how to write a homepage that gets calls](/blog/homepage-that-gets-calls/).
+
 ## 2. Service pages (one for each main service)
 
 This is where most small business websites fall short. A single "Services" page with a bullet list isn't enough for customers or for Google.
