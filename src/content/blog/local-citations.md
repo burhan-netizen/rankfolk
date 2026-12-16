@@ -142,7 +142,7 @@ There's no magic number. Most local businesses do well with the core listings pl
 
 ### Do citations need a link to count?
 
-No. A mention of your business name, address and phone number is a citation even without a link. Links from good local sites are a bonus, and they also help your website's wider SEO.
+No. A mention of your business name, address and phone number is a citation even without a link. Links from good local sites are a bonus, and they also help your website's wider SEO. See [how to get backlinks for a local business](/blog/local-business-backlinks/).
 
 ### Are citations still a Google ranking factor?
 

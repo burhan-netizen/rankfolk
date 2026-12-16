@@ -81,7 +81,7 @@ Prominence also comes from other websites mentioning you. Good local sources inc
 - Sponsorships of local teams, events or charities
 - Trade bodies and accreditation schemes
 
-Quality beats quantity. One link from your local council's business directory or a respected trade association is worth more than fifty from random sites.
+Quality beats quantity. One link from your local council's business directory or a respected trade association is worth more than fifty from random sites. Our guide on [how to get backlinks for a local business](/blog/local-business-backlinks/) shows how to ask for each one.
 
 ## Step 6: Post updates and photos on your profile
 

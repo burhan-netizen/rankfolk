@@ -27,7 +27,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 19. New: LocalBusiness schema explained for small businesses
 - [x] 20. Update: free-seo-tools-for-small-business (free local SEO tools, Rankfolk tools)
 - [x] 21. New: How to write a homepage that gets calls
-- [ ] 22. New: How to get backlinks for a local business
+- [x] 22. New: How to get backlinks for a local business
 - [ ] 23. New: Google Guaranteed vs Google Screened explained
 - [ ] 24. Update: roofing-seo (refresh for "seo for roofers")
 - [ ] 25. New: Is Nextdoor worth it for contractors?
@@ -60,3 +60,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-12: LocalBusiness Schema Explained for Small Businesses: https://rankfolk.com/blog/localbusiness-schema/
 - 2026-12-13: The Best Free SEO Tools for Small Businesses, Including Local SEO (update): https://rankfolk.com/blog/free-seo-tools-for-small-business/
 - 2026-12-15: How to Write a Homepage That Gets Calls: https://rankfolk.com/blog/homepage-that-gets-calls/
+- 2026-12-16: How to Get Backlinks for a Local Business: https://rankfolk.com/blog/local-business-backlinks/
