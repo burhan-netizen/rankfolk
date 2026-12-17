@@ -23,7 +23,7 @@ There's no single product called Google Local any more. When people use the term
 | **The local finder** | The longer list you get when you tap "More places" or "More businesses" under the local pack | Free |
 | **Google Maps results** | The full list of businesses when you search in the Maps app or website | Free |
 | **Your Business Profile** | The panel showing your hours, reviews, photos and call button | Free |
-| **Local Services Ads** | Ads at the very top for service searches, often with a "Google Guaranteed" or "Google Screened" badge | Paid per lead |
+| **Local Services Ads** | Ads at the very top for service searches, often with a "Google Verified" badge (which replaced Google Guaranteed and Google Screened) | Paid per lead |
 | **Local search ads** | Normal Google Ads shown in Maps and local results | Paid per click |
 
 So if you've heard "you need to be on Google Local", it almost always means **you need a complete, verified Google Business Profile**. That's the free part, and it's where most businesses should start.

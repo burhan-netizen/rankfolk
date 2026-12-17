@@ -20,7 +20,7 @@ Google's [Local Services Ads overview](https://support.google.com/localservices/
 - You tell Google your services, hours and service area.
 - Google creates a profile for your ad, showing your business name, location, star rating and review count, hours and photos.
 - When someone clicks your ad, they see your profile and can call or message you. Calls go through a tracking number that forwards to your phone.
-- Businesses that pass Google's checks can show a "Google Verified" badge in most categories.
+- Businesses that pass Google's checks can show a "Google Verified" badge in most categories. It replaced the older Google Guaranteed and Google Screened badges ([what changed](/blog/google-guaranteed-vs-google-screened/)).
 - You only pay when a customer gets in touch through the ad.
 
 LSAs aren't available in every country or every business category. Check the [Local Services Ads site](https://ads.google.com/local-services-ads/) to see if your trade and area are eligible.

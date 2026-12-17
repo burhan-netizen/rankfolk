@@ -131,7 +131,7 @@ Run your homepage through our [free website audit](/tools/website-audit/) to che
 
 ## What about Google Ads and Local Services Ads?
 
-Legal clicks can be very expensive in Google Ads, so check Google Keyword Planner for your practice area and city before you commit a budget. In the US and some other countries, lawyers can also use Local Services Ads, which show at the top of the page with a "Google Screened" badge and charge per lead rather than per click. In the US, screening includes a state bar license check for each lawyer in the firm ([Google's requirements](https://support.google.com/localservices/answer/12174778?hl=en&co=GENIE.CountryCode%3DUS)). Read [are Google Local Services Ads worth it?](/blog/google-local-services-ads-worth-it/) before signing up. Ads work best on top of a strong profile and website, not instead of them.
+Legal clicks can be very expensive in Google Ads, so check Google Keyword Planner for your practice area and city before you commit a budget. In the US and some other countries, lawyers can also use Local Services Ads, which show at the top of the page with a "Google Verified" badge (it replaced the old "Google Screened" badge, see [Google Guaranteed vs Google Screened](/blog/google-guaranteed-vs-google-screened/)) and charge per lead rather than per click. In the US, screening includes a state bar license check for each lawyer in the firm ([Google's requirements](https://support.google.com/localservices/answer/12174778?hl=en&co=GENIE.CountryCode%3DUS)). Read [are Google Local Services Ads worth it?](/blog/google-local-services-ads-worth-it/) before signing up. Ads work best on top of a strong profile and website, not instead of them.
 
 ## Law firm SEO mistakes to avoid
 

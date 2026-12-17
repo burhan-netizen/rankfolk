@@ -28,7 +28,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 20. Update: free-seo-tools-for-small-business (free local SEO tools, Rankfolk tools)
 - [x] 21. New: How to write a homepage that gets calls
 - [x] 22. New: How to get backlinks for a local business
-- [ ] 23. New: Google Guaranteed vs Google Screened explained
+- [x] 23. New: Google Guaranteed vs Google Screened explained
 - [ ] 24. Update: roofing-seo (refresh for "seo for roofers")
 - [ ] 25. New: Is Nextdoor worth it for contractors?
 - [ ] 26. New: SEO for cleaning businesses
@@ -61,3 +61,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-13: The Best Free SEO Tools for Small Businesses, Including Local SEO (update): https://rankfolk.com/blog/free-seo-tools-for-small-business/
 - 2026-12-15: How to Write a Homepage That Gets Calls: https://rankfolk.com/blog/homepage-that-gets-calls/
 - 2026-12-16: How to Get Backlinks for a Local Business: https://rankfolk.com/blog/local-business-backlinks/
+- 2026-12-17: Google Guaranteed vs Google Screened: What Changed With Google Verified: https://rankfolk.com/blog/google-guaranteed-vs-google-screened/
