@@ -8,7 +8,7 @@ category: google-business-profile
 tags: ["google business profile", "gbp categories", "google maps", "local seo"]
 ---
 
-To choose your Google Business Profile categories, **pick one primary category that finishes the sentence "This business IS a...", as specifically as Google's list allows, then add a few additional categories only for other things your business genuinely is.** A roofer should pick "Roofing contractor", not "Contractor". A business that does both heating and cooling might pick "HVAC contractor" as primary and add "Heating contractor" or "Air conditioning contractor" only if those describe real parts of the business.
+To choose your Google Business Profile categories, **pick one primary category that finishes the sentence "This business IS a...", as specifically as Google's list allows, then add a few additional categories only for other things your business genuinely is.** A roofer should pick "Roofing contractor", not "Contractor" (see our guide to [SEO for roofers](/blog/roofing-seo/) for the rest of the setup). A business that does both heating and cooling might pick "HVAC contractor" as primary and add "Heating contractor" or "Air conditioning contractor" only if those describe real parts of the business.
 
 Getting this right matters because Google says in its [help page on business categories](https://support.google.com/business/answer/7249669) that **the categories you select affect your local ranking.** Below you'll find Google's own rules, how to find the best category for your trade, examples you can borrow, mistakes that cost calls, and how to change categories without getting your profile stuck in verification.
 

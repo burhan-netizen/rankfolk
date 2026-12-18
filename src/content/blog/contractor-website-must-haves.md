@@ -31,7 +31,7 @@ Ask only what you need to call them back: name, phone, email, address or suburb,
 
 ## 4. A separate page for each service
 
-One "Services" page that lists everything won't rank on Google and doesn't answer specific questions. Give each main service its own page, such as "Roof Repairs", "Roof Replacement" and "Gutter Installation", with photos, process and FAQs. This is the foundation of [SEO for contractors](/blog/seo-for-contractors/).
+One "Services" page that lists everything won't rank on Google and doesn't answer specific questions. Give each main service its own page, such as "Roof Repairs", "Roof Replacement" and "Gutter Installation", with photos, process and FAQs. This is the foundation of [SEO for contractors](/blog/seo-for-contractors/), and our guide to [SEO for roofers](/blog/roofing-seo/) shows the full set of pages a roofing site needs.
 
 ## 5. Your service area, clearly listed
 
