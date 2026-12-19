@@ -57,7 +57,7 @@ The lists below draw on the citation rankings published by [Whitespark](https://
 - BBB (Better Business Bureau), especially for home services
 - Foursquare, which feeds many apps and maps
 - MapQuest
-- Nextdoor, for neighborhood recommendations
+- Nextdoor, for neighborhood recommendations (see [is Nextdoor worth it?](/blog/is-nextdoor-worth-it/))
 - Angi, HomeAdvisor and Thumbtack if you use them for leads (see our take on [whether Angi and Thumbtack are worth it](/blog/are-angi-and-thumbtack-worth-it/))
 - Your trade association, manufacturer installer directories and state licensing lookup
 

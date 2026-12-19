@@ -99,6 +99,7 @@ The best approach for most contractors is to use lead sites as a **bridge**, not
 - **Google Business Profile:** free, and where many homeowners search first
 - **Google Local Services Ads:** pay per lead, but leads come only to you. See [are Local Services Ads worth it?](/blog/google-local-services-ads-worth-it/)
 - **Referrals from past customers and partner trades**
+- **Nextdoor recommendations:** free word of mouth in the neighborhoods you serve. See [is Nextdoor worth it for contractors?](/blog/is-nextdoor-worth-it/)
 - **Your own website and local SEO**
 
 ## Frequently asked questions

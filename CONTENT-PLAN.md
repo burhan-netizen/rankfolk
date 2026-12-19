@@ -30,7 +30,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 22. New: How to get backlinks for a local business
 - [x] 23. New: Google Guaranteed vs Google Screened explained
 - [x] 24. Update: roofing-seo (refresh for "seo for roofers")
-- [ ] 25. New: Is Nextdoor worth it for contractors?
+- [x] 25. New: Is Nextdoor worth it for contractors?
 - [ ] 26. New: SEO for cleaning businesses
 - [ ] 27. Update: business-not-showing-on-google-maps (refresh, cover query variants)
 - [ ] 28. New: SEO for painters
@@ -63,3 +63,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-16: How to Get Backlinks for a Local Business: https://rankfolk.com/blog/local-business-backlinks/
 - 2026-12-17: Google Guaranteed vs Google Screened: What Changed With Google Verified: https://rankfolk.com/blog/google-guaranteed-vs-google-screened/
 - 2026-12-18: SEO for Roofers: How Roofing Companies Get More Leads From Google (update): https://rankfolk.com/blog/roofing-seo/
+- 2026-12-19: Is Nextdoor Worth It for Contractors? An Honest Guide: https://rankfolk.com/blog/is-nextdoor-worth-it/
