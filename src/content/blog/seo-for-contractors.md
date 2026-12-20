@@ -136,6 +136,7 @@ We have trade-specific guides with the searches, service pages and mistakes that
 - [HVAC SEO](/blog/hvac-seo/)
 - [Roofing SEO](/blog/roofing-seo/)
 - [Landscaping SEO](/blog/landscaping-seo/)
+- [SEO for cleaning businesses](/blog/seo-for-cleaning-businesses/)
 
 ## Contractor SEO checklist
 

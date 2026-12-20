@@ -31,7 +31,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 23. New: Google Guaranteed vs Google Screened explained
 - [x] 24. Update: roofing-seo (refresh for "seo for roofers")
 - [x] 25. New: Is Nextdoor worth it for contractors?
-- [ ] 26. New: SEO for cleaning businesses
+- [x] 26. New: SEO for cleaning businesses
 - [ ] 27. Update: business-not-showing-on-google-maps (refresh, cover query variants)
 - [ ] 28. New: SEO for painters
 - [ ] 29. New: How to track calls from your website
@@ -64,3 +64,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-17: Google Guaranteed vs Google Screened: What Changed With Google Verified: https://rankfolk.com/blog/google-guaranteed-vs-google-screened/
 - 2026-12-18: SEO for Roofers: How Roofing Companies Get More Leads From Google (update): https://rankfolk.com/blog/roofing-seo/
 - 2026-12-19: Is Nextdoor Worth It for Contractors? An Honest Guide: https://rankfolk.com/blog/is-nextdoor-worth-it/
+- 2026-12-20: SEO for Cleaning Businesses: How Cleaners Get More Clients From Google: https://rankfolk.com/blog/seo-for-cleaning-businesses/
