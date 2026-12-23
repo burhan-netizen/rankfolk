@@ -25,7 +25,7 @@ Google also states there is no way to pay for a better local ranking. Ads appear
 
 ## 1. Verify your profile
 
-Unverified profiles are less likely to appear. If yours isn't verified, start there. See our guide to [verifying your Google Business Profile](/blog/google-business-profile-video-verification/).
+Unverified profiles are less likely to appear. If yours isn't verified, start there. See our guide to [verifying your Google Business Profile](/blog/google-business-profile-video-verification/). If your business doesn't appear on Maps at all, work through our guide to [why a business is not showing on Google Maps](/blog/business-not-showing-on-google-maps/) first.
 
 ## 2. Choose the right primary category
 
