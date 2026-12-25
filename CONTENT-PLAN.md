@@ -33,7 +33,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 25. New: Is Nextdoor worth it for contractors?
 - [x] 26. New: SEO for cleaning businesses
 - [x] 27. Update: business-not-showing-on-google-maps (refresh, cover query variants)
-- [ ] 28. New: SEO for painters
+- [x] 28. New: SEO for painters
 - [ ] 29. New: How to track calls from your website
 - [ ] 30. New: How to use Google Maps for your business
 
@@ -66,3 +66,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-19: Is Nextdoor Worth It for Contractors? An Honest Guide: https://rankfolk.com/blog/is-nextdoor-worth-it/
 - 2026-12-20: SEO for Cleaning Businesses: How Cleaners Get More Clients From Google: https://rankfolk.com/blog/seo-for-cleaning-businesses/
 - 2026-12-23: Why Is My Business Not Showing Up on Google Maps? 12 Fixes (update): https://rankfolk.com/blog/business-not-showing-on-google-maps/
+- 2026-12-25: SEO for Painters: How Painting Contractors Get More Jobs From Google: https://rankfolk.com/blog/seo-for-painters/

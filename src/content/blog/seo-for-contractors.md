@@ -137,6 +137,7 @@ We have trade-specific guides with the searches, service pages and mistakes that
 - [Roofing SEO](/blog/roofing-seo/)
 - [Landscaping SEO](/blog/landscaping-seo/)
 - [SEO for cleaning businesses](/blog/seo-for-cleaning-businesses/)
+- [SEO for painters](/blog/seo-for-painters/)
 
 ## Contractor SEO checklist
 
