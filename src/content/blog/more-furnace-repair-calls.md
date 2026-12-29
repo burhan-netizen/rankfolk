@@ -88,7 +88,7 @@ This is where most winter calls are lost. A homeowner with no heat who reaches v
 | Fully booked | Be honest about the next available slot, and offer a waitlist for cancellations |
 | Web forms | Reply within the hour during the day, with a phone call rather than an email |
 
-Track how many calls you miss. Many phone systems and call tracking tools show this. If you're missing a lot of calls in a cold snap, fixing that will usually bring in more jobs than any extra marketing.
+Track how many calls you miss. Many phone systems and call tracking tools show this (see [how to track calls from your website](/blog/track-calls-from-website/)). If you're missing a lot of calls in a cold snap, fixing that will usually bring in more jobs than any extra marketing.
 
 ## Step 6: Bring back the customers you already have
 

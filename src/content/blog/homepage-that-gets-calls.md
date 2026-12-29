@@ -134,7 +134,7 @@ Our free [website audit](/tools/website-audit/) checks your homepage for several
 
 ## How to tell if it's working
 
-Count calls before and after you change the homepage. The simplest way is to ask every new caller "How did you find us?" and keep a tally. You can also measure taps on your phone number: Google Ads can count clicks on the number on your mobile site, though Google's [help page](https://support.google.com/google-ads/answer/6095878?hl=en) is clear that this "only tracks clicks on your phone number, not actual phone calls." Google Analytics can record the same taps as an event. Give any change a few weeks before judging it, because calls go up and down with the seasons.
+Count calls before and after you change the homepage. The simplest way is to ask every new caller "How did you find us?" and keep a tally. You can also measure taps on your phone number: Google Ads can count clicks on the number on your mobile site, though Google's [help page](https://support.google.com/google-ads/answer/6095878?hl=en) is clear that this "only tracks clicks on your phone number, not actual phone calls." Google Analytics can record the same taps as an event. Our guide to [tracking calls from your website](/blog/track-calls-from-website/) walks through each option. Give any change a few weeks before judging it, because calls go up and down with the seasons.
 
 ## Frequently asked questions
 
