@@ -35,7 +35,7 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - [x] 27. Update: business-not-showing-on-google-maps (refresh, cover query variants)
 - [x] 28. New: SEO for painters
 - [x] 29. New: How to track calls from your website
-- [ ] 30. New: How to use Google Maps for your business
+- [x] 30. New: How to use Google Maps for your business
 
 ## Published
 
@@ -68,3 +68,4 @@ Approved by Burhan on 2026-11-24. Sources: Search Console queries (Oct to Nov 20
 - 2026-12-23: Why Is My Business Not Showing Up on Google Maps? 12 Fixes (update): https://rankfolk.com/blog/business-not-showing-on-google-maps/
 - 2026-12-25: SEO for Painters: How Painting Contractors Get More Jobs From Google: https://rankfolk.com/blog/seo-for-painters/
 - 2026-12-29: How to Track Calls From Your Website (Free and Paid Ways): https://rankfolk.com/blog/track-calls-from-website/
+- 2026-12-31: How to Use Google Maps for Your Business: A Practical Guide: https://rankfolk.com/blog/google-maps-for-business/

@@ -85,7 +85,7 @@ Your primary category is one of the strongest relevance signals. Pick the one th
 
 ### 3. Fill in every section
 
-Add your services, hours (including holiday hours), service areas, description, website and photos. A complete profile gives Google more to match against searches, and gives customers more reasons to call.
+Add your services, hours (including holiday hours), service areas, description, website and photos. A complete profile gives Google more to match against searches, and gives customers more reasons to call. You can update most of it from your phone: our guide on [how to use Google Maps for your business](/blog/google-maps-for-business/) shows where.
 
 ### 4. Get reviews, steadily
 

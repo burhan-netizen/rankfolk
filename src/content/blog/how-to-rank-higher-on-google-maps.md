@@ -95,7 +95,7 @@ Prominence includes how many websites link to your business. Good local sources 
 
 ## 12. Answer calls and messages quickly
 
-Customers often call straight from the map results. If they can't reach you, they call the next listing. Make sure your phone number goes to someone (or something) that answers, and check messages if you've turned them on.
+Customers often call straight from the map results. If they can't reach you, they call the next listing. Make sure your phone number goes to someone (or something) that answers, and check messages if you've turned them on. Our guide on [how to use Google Maps for your business](/blog/google-maps-for-business/) shows how to check your calls and update your profile from the Maps app.
 
 ## What not to do
 
